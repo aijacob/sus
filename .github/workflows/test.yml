@@ -4,6 +4,9 @@ on:
   push:
     branches: [main]
   pull_request:
+  # Mac tests are started by hand, before a release. GitHub often has no Mac machine free and cancels
+  # the job, which marked good commits as failed.
+  workflow_dispatch:
 
 permissions:
   contents: read
@@ -15,12 +18,7 @@ jobs:
     strategy:
       fail-fast: false
       matrix:
-        include:
-          - { os: ubuntu-22.04, python: "3.9" }
-          - { os: ubuntu-latest, python: "3.11" }
-          - { os: ubuntu-latest, python: "3.13" }
-          - { os: windows-latest, python: "3.12" }
-          - { os: macos-latest, python: "3.12" }
+        include: ${{ fromJSON(github.event_name == 'workflow_dispatch' && '[{"os":"macos-latest","python":"3.12"}]' || '[{"os":"ubuntu-22.04","python":"3.9"},{"os":"ubuntu-latest","python":"3.11"},{"os":"ubuntu-latest","python":"3.13"},{"os":"windows-latest","python":"3.12"}]') }}
     steps:
       - uses: actions/checkout@v7
       - uses: actions/setup-python@v7
