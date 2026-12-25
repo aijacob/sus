@@ -114,7 +114,7 @@ You do not need to name the skill. It starts when you ask about something that l
 
 Scams are built to be read quickly. sus reads slowly.
 
-| | |
+| It checks | What that means |
 |---|---|
 | **Where a link really goes** | Web addresses are read from the right. `paypal.com.account-verify.net` belongs to account-verify.net. |
 | **Addresses built to be misread** | `ezdrivema.com-tolls-pay.xyz` looks like it starts with a real site. It really goes to `com-tolls-pay.xyz`. |
