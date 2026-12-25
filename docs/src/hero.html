@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>sus hero</title>
+<style>
+  :root { --paper: #ffffff; --ink: #000000; --go: #00843d; --stop: #c8102e; --quiet: #5a5a5a; }
+  * { box-sizing: border-box; margin: 0; }
+  html, body { width: 1280px; height: 590px; background: var(--paper); color: var(--ink); }
+  body { font-family: "Bitter", serif; padding: 44px 64px 0; position: relative; }
+  .top { display: flex; justify-content: space-between; align-items: baseline; font-size: 21px; }
+  .top b { font-size: 30px; font-weight: 800; letter-spacing: -0.01em; }
+  .top span { color: var(--quiet); }
+  .chart { margin-top: 18px; }
+  .row { display: grid; grid-template-columns: 56px 1fr 56px; align-items: center; }
+  .row .n { font-size: 20px; color: var(--quiet); }
+  .row .n:last-child { text-align: right; }
+  .addr { font-weight: 800; font-size: 108px; line-height: 1.24; letter-spacing: 0.035em; text-align: center; white-space: nowrap; }
+  .bar { height: 12px; margin: 6px 56px 0; }
+  .bar.go { background: var(--go); }
+  .bar.stop { background: var(--stop); }
+  .row + .bar + .row { margin-top: 14px; }
+  .mark { position: absolute; width: 0; height: 0; border-left: 13px solid transparent; border-right: 13px solid transparent; border-bottom: 20px solid var(--stop); }
+  .note { position: absolute; font-size: 19px; color: var(--stop); font-weight: 600; white-space: nowrap; }
+  .say { position: absolute; left: 120px; right: 120px; bottom: 38px; font-size: 25px; line-height: 1.36; text-align: center; }
+</style>
+</head>
+<body>
+  <div class="top"><b>sus</b><span>Paste anything suspicious. Get a straight answer.</span></div>
+  <div class="chart">
+    <div class="row"><span class="n">1</span><div class="addr">paypal.com</div><span class="n">1</span></div>
+    <div class="bar go"></div>
+    <div class="row"><span class="n">2</span><div class="addr" id="fake">p<span id="letter">а</span>ypal.com</div><span class="n">2</span></div>
+    <div class="bar stop"></div>
+  </div>
+  <div class="mark" id="mark"></div>
+  <div class="note" id="note">this letter is Cyrillic</div>
+  <p class="say">Line 2 is not PayPal. One letter comes from another alphabet, and the address belongs to someone else. You can’t see it. sus can, without opening the link.</p>
+  <script>
+    const r = document.getElementById('letter').getBoundingClientRect();
+    const bar = document.querySelector('.bar.stop').getBoundingClientRect();
+    const mark = document.getElementById('mark'), note = document.getElementById('note');
+    mark.style.left = (r.left + r.width / 2 - 13) + 'px';
+    mark.style.top = (bar.bottom + 8) + 'px';
+    note.style.left = (r.left + r.width / 2 + 24) + 'px';
+    note.style.top = (bar.bottom + 6) + 'px';
+  </script>
+</body>
+</html>

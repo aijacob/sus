@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use sus in your work, please cite it.
+title: "sus: a scam and phishing checker for Claude"
+type: software
+authors:
+  - family-names: Jacob
+    given-names: Athul Iyju
+    website: https://athuliyjujacob.com
+version: 1.0.0
+date-released: 2026-12-25
+license: MIT
+repository-code: https://github.com/aijacob/sus
+keywords: [scam checker, phishing detection, smishing, fraud prevention, homograph attack, online safety]

@@ -1,0 +1,29 @@
+name: False alarm
+description: sus called a real message a scam or a likely scam.
+title: "False alarm: "
+labels: ["false alarm"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        A checker that cries wolf gets ignored, so these matter as much as misses.
+        Remove your name, phone number and any codes before pasting.
+  - type: textarea
+    id: message
+    attributes:
+      label: The message
+      render: text
+    validations:
+      required: true
+  - type: textarea
+    id: output
+    attributes:
+      label: What sus said
+      description: The verdict and the reasons it gave. The output of `sus.py check --json` is ideal if you have it.
+      render: text
+  - type: textarea
+    id: real
+    attributes:
+      label: How do you know it was real?
+    validations:
+      required: true

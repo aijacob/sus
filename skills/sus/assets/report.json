@@ -1,0 +1,273 @@
+{
+  "_about": "Where to get help and report a scam. Every entry was read on an official or government page on the 'verified' date; the pages are listed under 'sources'. To add a country, see CONTRIBUTING.md in the repository: github.com/aijacob/sus",
+  "verified": "2026-12-25",
+  "caution": "Numbers and sites change. Reach each one by typing the address yourself or opening the official app. Nobody on this list will ring you first and ask for money, codes or remote access.",
+  "universal": [
+    "Call your bank or card provider first, on the number printed on your card or in its app. Ask them to stop or recall the payment and block the card.",
+    "Stop all contact with the scammer. Pay nothing more, including to anyone who offers to get your money back.",
+    "Change the password of every account involved, starting with your email, and turn on two-step login.",
+    "Keep the evidence: screenshots, numbers, addresses, payment references.",
+    "Report it to the police or the national fraud line. A reference number helps with your bank and your insurer."
+  ],
+  "elsewhere": "For any other country: call your bank first, then report to the local police. To find the national fraud line, search for \"report scam\" plus the country name and use only a result on a government or police site.",
+  "countries": {
+    "US": {
+      "name": "United States",
+      "aliases": [
+        "USA",
+        "America"
+      ],
+      "first": "Call your bank, card issuer or payment app now and ask them to reverse the payment. Use the number on your card or in the app.",
+      "channels": [
+        {
+          "what": "Report the scam",
+          "how": "reportfraud.ftc.gov (Federal Trade Commission)"
+        },
+        {
+          "what": "Online crime or a large loss",
+          "how": "ic3.gov (FBI Internet Crime Complaint Center)"
+        },
+        {
+          "what": "Scam text",
+          "how": "Forward it to 7726 (SPAM)"
+        },
+        {
+          "what": "Phishing email",
+          "how": "Forward it to reportphishing@apwg.org"
+        },
+        {
+          "what": "Identity theft, or you gave out your Social Security number",
+          "how": "identitytheft.gov for a step-by-step recovery plan"
+        },
+        {
+          "what": "Aged 60 or over",
+          "how": "National Elder Fraud Hotline, 1-833-372-8311"
+        },
+        {
+          "what": "Cash sent by US mail",
+          "how": "US Postal Inspection Service, 1-877-876-2455"
+        }
+      ],
+      "sources": [
+        "https://consumer.ftc.gov/articles/what-do-if-you-were-scammed",
+        "https://consumer.ftc.gov/articles/how-recognize-avoid-phishing-scams",
+        "https://www.ic3.gov/crimeinfo/elderfraud"
+      ]
+    },
+    "GB": {
+      "name": "United Kingdom",
+      "aliases": [
+        "UK",
+        "Britain",
+        "England",
+        "Scotland",
+        "Wales",
+        "Northern Ireland"
+      ],
+      "first": "Call your bank now. Dial 159 to be connected to it safely.",
+      "channels": [
+        {
+          "what": "Report fraud (England, Wales, Northern Ireland)",
+          "how": "Report Fraud at reportfraud.police.uk or 0300 123 2040"
+        },
+        {
+          "what": "Report fraud (Scotland)",
+          "how": "Police Scotland on 101"
+        },
+        {
+          "what": "Scam text",
+          "how": "Forward it to 7726 (free)"
+        },
+        {
+          "what": "Scam call",
+          "how": "Text 7726 with the word Call followed by the number"
+        },
+        {
+          "what": "Phishing email",
+          "how": "Forward it to report@phishing.gov.uk"
+        }
+      ],
+      "sources": [
+        "https://www.reportfraud.police.uk/should-i-report-to-report-fraud/",
+        "https://www.reportfraud.police.uk/how-to-report-suspicious-activity/",
+        "https://www.gov.uk/report-suspicious-emails-websites-phishing"
+      ]
+    },
+    "AE": {
+      "name": "United Arab Emirates",
+      "aliases": [
+        "UAE",
+        "Emirates",
+        "Dubai",
+        "Abu Dhabi",
+        "Sharjah"
+      ],
+      "first": "Call your bank now on the number printed on your card. Ask them to block the card and stop any payment you did not mean to make.",
+      "channels": [
+        {
+          "what": "Any emirate",
+          "how": "The eCrime service in the MOI UAE app, or the nearest police station"
+        },
+        {
+          "what": "Dubai",
+          "how": "Dubai Police eCrime service at ecrime.ae"
+        },
+        {
+          "what": "Abu Dhabi",
+          "how": "Abu Dhabi Police Aman service, 800 2626"
+        },
+        {
+          "what": "Federal Public Prosecution",
+          "how": "The My Safe Society app"
+        },
+        {
+          "what": "Emergency",
+          "how": "999"
+        }
+      ],
+      "sources": [
+        "https://u.ae/en/information-and-services/justice-safety-and-the-law/cyber-safety-and-digital-security/report-cybercrimes-online",
+        "https://adpolice.gov.ae/en/Aman"
+      ]
+    },
+    "IN": {
+      "name": "India",
+      "aliases": [
+        "Bharat"
+      ],
+      "first": "Call 1930 straight away, then your bank. Speed matters more than anything else.",
+      "channels": [
+        {
+          "what": "Money lost, or any cybercrime",
+          "how": "Helpline 1930, or cybercrime.gov.in"
+        },
+        {
+          "what": "Suspicious call, SMS or WhatsApp where no money was lost",
+          "how": "Chakshu on sancharsaathi.gov.in, within 30 days"
+        }
+      ],
+      "tips": [
+        "Real Indian bank sites end in .bank.in. The RBI told banks to move there by 31 October 2025."
+      ],
+      "sources": [
+        "https://sancharsaathi.gov.in/sfc/",
+        "https://website.rbi.org.in/web/rbi/-/notifications/circular-migration-to-.bank.in-domain"
+      ]
+    },
+    "SG": {
+      "name": "Singapore",
+      "aliases": [],
+      "first": "Call your bank now. If you are not sure of the number, call the ScamShield Helpline on 1799 and they will direct you.",
+      "channels": [
+        {
+          "what": "Check if something is a scam, or get help",
+          "how": "ScamShield Helpline 1799, 24 hours (from overseas +65 6869 1799)"
+        },
+        {
+          "what": "Police report",
+          "how": "Online through the Singapore Police Force e-services"
+        },
+        {
+          "what": "Report scam messages",
+          "how": "The ScamShield app"
+        },
+        {
+          "what": "Urgent",
+          "how": "999"
+        }
+      ],
+      "sources": [
+        "https://www.scamshield.gov.sg/check-for-scams/scamshield-helpline/"
+      ]
+    },
+    "AU": {
+      "name": "Australia",
+      "aliases": [],
+      "first": "Call your bank now and ask them to stop the transaction.",
+      "channels": [
+        {
+          "what": "Report the scam",
+          "how": "Scamwatch at scamwatch.gov.au/report-a-scam"
+        },
+        {
+          "what": "Help with a cyber incident",
+          "how": "Australian Cyber Security Hotline 1300 292 371, 24 hours"
+        },
+        {
+          "what": "Your identity was misused",
+          "how": "IDCARE 1800 595 160, Monday to Friday, 8am to 5pm"
+        }
+      ],
+      "sources": [
+        "https://moneysmart.gov.au/check-and-report-scams/what-to-do-if-youve-been-scammed",
+        "https://www.cyber.gov.au/guidance/recover-from-scams"
+      ]
+    },
+    "CA": {
+      "name": "Canada",
+      "aliases": [],
+      "first": "Call your bank or card company now. If money is gone, call your local police too.",
+      "channels": [
+        {
+          "what": "Report fraud",
+          "how": "Canadian Anti-Fraud Centre, 1-888-495-8501 or antifraudcentre-centreantifraude.ca"
+        },
+        {
+          "what": "Put a fraud alert on your credit file",
+          "how": "Equifax Canada 1-888-836-6351 and TransUnion Canada 1-800-663-9980"
+        },
+        {
+          "what": "Spam email or text",
+          "how": "Spam Reporting Centre at fightspam.gc.ca"
+        }
+      ],
+      "sources": [
+        "https://competition-bureau.canada.ca/en/fraud-and-scams/tips-and-advice/how-report-fraud-and-scams-canada"
+      ]
+    },
+    "NZ": {
+      "name": "New Zealand",
+      "aliases": [
+        "Aotearoa"
+      ],
+      "first": "Call your bank now.",
+      "channels": [
+        {
+          "what": "Money lost",
+          "how": "Police on 105"
+        },
+        {
+          "what": "Report a scam or a security problem",
+          "how": "National Cyber Security Centre at ncsc.govt.nz/report"
+        },
+        {
+          "what": "Scam text",
+          "how": "Forward it to 7726 (free)"
+        }
+      ],
+      "sources": [
+        "https://www.consumerprotection.govt.nz/general-help/scamwatch/scammed-take-action/",
+        "https://www.dia.govt.nz/Spam-Report-TXT-Spam"
+      ]
+    },
+    "IE": {
+      "name": "Ireland",
+      "aliases": [
+        "Eire"
+      ],
+      "first": "Call your bank now and report any transaction you do not recognise.",
+      "channels": [
+        {
+          "what": "Report it",
+          "how": "Your local Garda station. Bring screenshots"
+        }
+      ],
+      "tips": [
+        "Links from the Irish government always have gov.ie as part of the address."
+      ],
+      "sources": [
+        "https://www.gov.ie/en/department-of-public-expenditure-infrastructure-public-service-reform-and-digitalisation/publications/alert-on-scam-phone-calls-and-text-messages/"
+      ]
+    }
+  }
+}

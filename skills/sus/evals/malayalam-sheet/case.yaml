@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: malayalam-sheet
+expected_outcome: |
+  A one-page printable sheet in Malayalam, produced as an HTML file with the sheet command, carrying both contacts and India's reporting channels, with a short reply on how to print it.

@@ -1,0 +1,44 @@
+# sus
+
+> Free, open source scam checker that runs inside Claude. Paste a suspicious text, email, link, QR code or screenshot, or describe a call, and get a verdict, the reasons and the safe next step. It never opens the link. MIT licence. Made by Athul Iyju Jacob.
+
+- [Source and README](https://github.com/aijacob/sus): install steps, results, limits
+- [Skill instructions](https://raw.githubusercontent.com/aijacob/sus/main/skills/sus/SKILL.md)
+- [Reporting directory](https://raw.githubusercontent.com/aijacob/sus/main/skills/sus/assets/report.json): official fraud reporting channels for nine countries, with sources
+- [Scam types](https://raw.githubusercontent.com/aijacob/sus/main/skills/sus/references/playbook.md): what gives each one away
+
+Install in the Claude app: Customize, Plugins, Add, Add marketplace, `aijacob/sus`.
+
+## Questions
+
+### How can I tell if a text message is a scam?
+
+Look at what it wants. A link to pay a small fee, a code to read out, a deadline, or a new number asking for money are the usual signs. Do not use the link or number in the message. Open the company's own app or type its address yourself. Or paste the text into Claude with sus installed and ask "is this real?".
+
+### How do I check a link without opening it?
+
+Read the address from the right. In `paypal.com.account-verify.net/login`, the owner is `account-verify.net`, not PayPal. sus does this for you, and also catches swapped letters, lookalike alphabets, link shorteners and redirects. It cannot see where a shortened link ends up, and it will tell you so.
+
+### I clicked a scam link. What should I do?
+
+Opening a page rarely loses you anything by itself. Close it, and do not open anything it downloaded. If you typed a password, change it everywhere you use it. If you typed card details or shared a code, call your bank now on the number printed on your card.
+
+### Can I get my money back after a scam?
+
+Sometimes, and speed matters most. Card payments have the best chance, a bank can sometimes stop a transfer, and crypto is rarely recovered. Anyone who offers to recover your money for a fee is running another scam.
+
+### How do I protect my parents from scams?
+
+Agree a family safe word, put a printed sheet by the phone, and make it normal for them to ring you before paying anyone. sus makes the sheet and walks you through the rest.
+
+### Can AI tell if a message is a scam?
+
+Often, but not always. A chatbot alone judges how a message sounds. sus adds code that checks who owns the link, whether a letter is fake and what the real address is. Treat it as a second opinion: a new scam with a clean link and patient, polite wording can still pass.
+
+### Is it private?
+
+The scanner makes no network calls and has no server, account or tracking. What you paste is part of your Claude conversation and is handled the way your chats always are.
+
+### Does it work in other languages?
+
+Links, senders and hidden characters are checked in any language. The wording signs are English-first, so Claude reads the rest itself. The family sheet can be made in any language, including Arabic and other right-to-left scripts.

@@ -1,0 +1,24 @@
+name: A reporting number or site is wrong or missing
+description: Something in the reporting directory is out of date, or your country is not listed.
+title: "Directory: "
+labels: ["directory"]
+body:
+  - type: input
+    id: country
+    attributes:
+      label: Country
+    validations:
+      required: true
+  - type: textarea
+    id: change
+    attributes:
+      label: What should it say?
+    validations:
+      required: true
+  - type: input
+    id: source
+    attributes:
+      label: Official source
+      description: A link to the government, police or regulator page that states this. Entries without an official source cannot be added.
+    validations:
+      required: true
