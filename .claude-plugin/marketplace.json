@@ -1,0 +1,24 @@
+{
+  "name": "sus",
+  "description": "sus: the scam checker. Paste anything suspicious, get a straight answer.",
+  "owner": {
+    "name": "Athul Iyju Jacob",
+    "email": "aijacob@oldport.ae",
+    "url": "https://github.com/aijacob"
+  },
+  "plugins": [
+    {
+      "name": "sus",
+      "source": "./",
+      "description": "Checks texts, emails, links, QR codes, calls and offers for scams without opening anything, then says what to do next. Includes real reporting numbers for nine countries, a printable sheet for relatives and practice drills.",
+      "category": "productivity",
+      "tags": [
+        "scam",
+        "phishing",
+        "fraud",
+        "safety",
+        "family"
+      ]
+    }
+  ]
+}

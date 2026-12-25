@@ -1,0 +1,34 @@
+name: It missed a scam
+description: sus said "no red flags" or "can't tell" about something that was a scam.
+title: "Missed: "
+labels: ["missed scam"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you. Misses are the most useful reports there are.
+        Before you paste: remove your name, phone number and any codes, and break the link so nobody can tap it (write `example[.]com`).
+  - type: textarea
+    id: message
+    attributes:
+      label: The message
+      description: As close to the original as you can, with personal details removed.
+      render: text
+    validations:
+      required: true
+  - type: dropdown
+    id: channel
+    attributes:
+      label: How did it arrive?
+      options: [Text message, Email, WhatsApp or other chat app, Phone call, Social media, Website or pop-up, Letter, Other]
+    validations:
+      required: true
+  - type: input
+    id: country
+    attributes:
+      label: Country
+  - type: textarea
+    id: how
+    attributes:
+      label: How do you know it was a scam?
+      description: What gave it away in the end, or what happened next.

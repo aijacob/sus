@@ -1,0 +1,27 @@
+{
+  "name": "sus",
+  "displayName": "sus",
+  "version": "1.0.0",
+  "description": "sus: paste anything suspicious, get a straight answer. Checks texts, emails, links, QR codes, calls and offers for scams without opening anything, then says what to do next.",
+  "author": {
+    "name": "Athul Iyju Jacob",
+    "email": "aijacob@oldport.ae",
+    "url": "https://github.com/aijacob"
+  },
+  "homepage": "https://github.com/aijacob/sus",
+  "repository": "https://github.com/aijacob/sus",
+  "license": "MIT",
+  "keywords": [
+    "scam-checker",
+    "scam",
+    "phishing",
+    "phishing-detection",
+    "smishing",
+    "fraud-prevention",
+    "link-checker",
+    "qr-code",
+    "online-safety",
+    "family",
+    "claude-skill"
+  ]
+}

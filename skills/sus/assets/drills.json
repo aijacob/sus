@@ -1,0 +1,197 @@
+{
+  "_about": "Practice messages for drill mode. Scam examples are invented from publicly documented patterns and their links are made up. Real examples follow the way genuine organisations write. 'regions' is a list of country codes, or 'any'.",
+  "drills": [
+    {
+      "id": "parcel-address", "answer": "scam", "channel": "text message", "from": "USPS", "regions": ["US"],
+      "text": "USPS: your package cannot be delivered due to an incomplete address. Update it within 12 hours: usps-parcel-update.top/address",
+      "tells": ["The link ends in usps-parcel-update.top. The real site is usps.com.", "A 12 hour deadline for a parcel.", "The post office does not have your mobile number unless you gave it for this exact parcel."],
+      "lesson": "Read a link from the end. Whatever sits just before the first single slash is the real site. Everything to the left of that is decoration."
+    },
+    {
+      "id": "parcel-fee", "answer": "scam", "channel": "text message", "from": "Royal Mail", "regions": ["GB", "IE"],
+      "text": "Royal Mail: your parcel is waiting. A £1.45 shipping fee is unpaid. Pay now to avoid it being returned: royalmail-fee-payment.com",
+      "tells": ["Royal Mail's site is royalmail.com. This one only contains the words.", "A tiny fee. The aim is your card number, not the £1.45.", "The sender name on a text can be set to anything."],
+      "lesson": "A small fee is not small. It is the hook for your card details."
+    },
+    {
+      "id": "hi-mum", "answer": "scam", "channel": "WhatsApp", "from": "+44 7700 900412 (not in your contacts)", "regions": ["any"],
+      "text": "Hi mum, dropped my phone down the toilet so this is my new number, you can delete the old one. Can you help me pay something today? My banking app won't work on this phone yet",
+      "tells": ["A new number plus 'delete the old one'.", "Money is needed today.", "No name, nothing only your child would know."],
+      "lesson": "Ring the old number. If it really is your child, they will laugh. If it is not, you just saved your money."
+    },
+    {
+      "id": "safe-account", "answer": "scam", "channel": "phone call", "from": "A calm, professional voice from 'your bank's fraud team'", "regions": ["any"],
+      "text": "We have stopped two payments on your account, but your savings are still at risk. I am going to help you move them to a safe account in your name. If the app shows a warning, that is expected, just continue. Please don't hang up while we do this.",
+      "tells": ["'Safe account'. No bank has ever done this.", "Told to ignore your bank's own warning screen.", "Told not to hang up."],
+      "lesson": "The more helpful and urgent the 'fraud team' sounds, the more certain it is a scam. Hang up and call the number on your card."
+    },
+    {
+      "id": "code-by-mistake", "answer": "scam", "channel": "WhatsApp", "from": "A friend's real account", "regions": ["any"],
+      "text": "Hey! I sent a 6 digit code to your phone by mistake, can you send it to me quickly? 🙏",
+      "tells": ["The code on your phone is for YOUR account.", "Your friend's account has already been stolen. This is the thief using it.", "'Quickly'."],
+      "lesson": "A code that arrives on your phone opens your account and nobody else's. Never pass one on, whoever asks."
+    },
+    {
+      "id": "renewal-invoice", "answer": "scam", "channel": "email", "from": "Norton Billing <billing.norton.renewal@gmail.com>", "regions": ["any"],
+      "text": "Thank you for your order. Your Norton 360 Total Protection has been auto-renewed for $349.99 and will be charged to your card today. If you did not authorise this, call our billing desk on +1 (888) 555-0155 within 24 hours to cancel.",
+      "tells": ["Sent from a gmail.com address.", "The only way out is to phone them.", "A charge you never agreed to, with a deadline."],
+      "lesson": "A surprise invoice wants one thing: a phone call. Check your real bank statement instead. If nothing was taken, delete it."
+    },
+    {
+      "id": "at-sign", "answer": "scam", "channel": "text message", "from": "Chase", "regions": ["US"],
+      "text": "Chase: we blocked a $1,249.00 purchase at Apple Store. If this was not you, secure your account now: https://chase.com@acct-review.cfd/login",
+      "tells": ["There is an @ in the link. Everything before it is ignored. The real site is acct-review.cfd.", "A frightening amount.", "'Secure your account now'."],
+      "lesson": "An @ inside a link means the part you recognise is a decoy."
+    },
+    {
+      "id": "like-videos", "answer": "scam", "channel": "Telegram", "from": "Sophie | HR", "regions": ["any"],
+      "text": "Hello, I'm Sophie from a global marketing agency. We got your number from a recruitment partner. Flexible part-time job: like YouTube videos, 10 to 20 minutes a day, earn $150 to $400 daily, paid the same day. Shall I send the details?",
+      "tells": ["Nobody pays $400 a day for likes.", "A recruiter you never applied to.", "Next step: small real payouts, then 'recharge' to unlock bigger tasks."],
+      "lesson": "In a real job, money only moves one way: from them to you."
+    },
+    {
+      "id": "vip-signals", "answer": "scam", "channel": "WhatsApp group you were added to", "from": "Prof. Daniel's Wealth Circle", "regions": ["any"],
+      "text": "Good morning family. Yesterday's signal closed +38%. Screenshots above. Assistant Emily will open 20 new VIP seats today: guaranteed 3% daily with the professor's AI model. Message her to reserve.",
+      "tells": ["Guaranteed returns.", "A group you never joined, full of excited strangers. Most are the same person.", "A professor and an assistant."],
+      "lesson": "Fake platforms show any profit they like. The test is taking money out, and that is where it ends."
+    },
+    {
+      "id": "traffic-fine", "answer": "scam", "channel": "text message", "from": "DubaiPolice", "regions": ["AE"],
+      "text": "Dubai Police: you have an unpaid traffic fine of AED 150. Pay within 24 hours to avoid the fine doubling and suspension of your Emirates ID: dubaipolice.ae-fines.click",
+      "tells": ["The site is ae-fines.click. Dubai Police is dubaipolice.gov.ae.", "A 24 hour deadline and a threat to your ID.", "Fines are checked in the Dubai Police or RTA app, never through a texted link."],
+      "lesson": "Government addresses end in .gov.ae. Nobody can buy one of those."
+    },
+    {
+      "id": "toll-text", "answer": "scam", "channel": "text message", "from": "+1 (555) 013-4471", "regions": ["US", "CA", "AU", "NZ"],
+      "text": "Final reminder: you have an outstanding toll of $6.99. Pay by tomorrow to avoid a $50 late fee and suspension of your vehicle registration: tollservices-pay.xyz",
+      "tells": ["It does not say which road, which day or which car.", "A link ending in .xyz.", "'Final reminder' for something you never heard of."],
+      "lesson": "Toll and parking bodies write to the registered keeper or bill you in their app. Check there, by typing the address yourself."
+    },
+    {
+      "id": "video-arrest", "answer": "scam", "channel": "phone call, then a video call", "from": "'Inspector Sharma, Cyber Crime'", "regions": ["IN"],
+      "text": "A SIM in your name was used to send illegal messages and your Aadhaar is linked to a money laundering case. You are under digital arrest. Stay on this video call. Do not contact anyone. To verify your funds you will transfer them to an RBI supervised account.",
+      "tells": ["'Digital arrest' does not exist in law.", "Told to contact nobody.", "Money moved 'to verify' it."],
+      "lesson": "Police do not arrest, question or collect money over a video call. Hang up and call 1930."
+    },
+    {
+      "id": "kyc-apk", "answer": "scam", "channel": "text message", "from": "SBIINB", "regions": ["IN"],
+      "text": "Dear customer, your SBI YONO account will be blocked today. Update your PAN immediately by installing the app: sbi-kyc-update.in.net/yono.apk",
+      "tells": ["An .apk file from a link. Real apps come from the Play Store.", "Blocked 'today'.", "Real Indian bank sites end in .bank.in."],
+      "lesson": "An app from a link can read your texts, including every code your bank sends you."
+    },
+    {
+      "id": "scan-to-receive", "answer": "scam", "channel": "WhatsApp", "from": "A buyer for the sofa you listed", "regions": ["IN"],
+      "text": "Sir I am sending you Rs 5000 advance now. Please scan this QR code and enter your UPI PIN to receive the money in your account.",
+      "tells": ["You never enter a PIN to receive money.", "Scanning a code is how you pay, not how you get paid.", "A buyer in a hurry to pay for something unseen."],
+      "lesson": "PIN means money is leaving. Always."
+    },
+    {
+      "id": "new-device", "answer": "scam", "channel": "text message", "from": "DBS", "regions": ["SG"],
+      "text": "DBS: a new device has been registered for digibank. If this was not you, verify now at dbs-sg.secure-digibank.cc",
+      "tells": ["The site is secure-digibank.cc. DBS is dbs.com.sg.", "Singapore banks removed clickable links from their texts.", "'Verify now'."],
+      "lesson": "Not sure? Call 1799, the ScamShield Helpline. It runs all day and night."
+    },
+    {
+      "id": "mygov", "answer": "scam", "channel": "text message", "from": "myGov", "regions": ["AU"],
+      "text": "myGov: your Medicare details are out of date. Update now to keep your benefits: my-gov-au.services-update.online",
+      "tells": ["The site is services-update.online. myGov is my.gov.au.", "myGov does not send links in texts.", "A threat to your benefits."],
+      "lesson": "Open the myGov app or type my.gov.au yourself. Messages wait for you in the inbox there."
+    },
+    {
+      "id": "boss-cards", "answer": "scam", "channel": "email", "from": "Managing Director <md.office.desk@outlook.com>", "regions": ["any"],
+      "text": "Are you at your desk? I'm going into a meeting and can't take calls. I need a quick favour: pick up 5 Apple gift cards at $100 each for a client surprise and send me photos of the codes. Keep it between us for now, I'll reimburse you this afternoon.",
+      "tells": ["Gift cards as a business expense.", "Cannot take calls, keep it quiet.", "A free outlook.com address with the boss's title in it."],
+      "lesson": "Walk over or ring the real person. Thirty seconds ends this scam."
+    },
+    {
+      "id": "tickets-ff", "answer": "scam", "channel": "social media", "from": "A seller with two spare concert tickets", "regions": ["any"],
+      "text": "Yes still available! Face value, I just can't go anymore 😢 Can you send it as friends and family so I don't lose the fees? I'll transfer the tickets the second it lands.",
+      "tells": ["'Friends and family' removes every protection you have as a buyer.", "You pay first, to a stranger.", "A sold-out show at face value."],
+      "lesson": "If a seller will not accept a protected payment, there is nothing to sell."
+    },
+    {
+      "id": "reply-y", "answer": "scam", "channel": "text message", "from": "+63 912 555 0142", "regions": ["any"],
+      "text": "Your parcel could not be delivered because the house number is missing. Please confirm within 24 hours. (Reply Y, then exit the message and open it again to activate the link, or copy the link into Safari) evri.parcel-track.icu/gb",
+      "tells": ["Your phone turned the link off because the sender is unknown. They are asking you to turn it back on.", "An overseas number for a local courier.", "The real site here is parcel-track.icu."],
+      "lesson": "When a message explains how to get around your phone's protection, that is the whole answer."
+    },
+    {
+      "id": "webcam-bluff", "answer": "scam", "channel": "email", "from": "your own email address", "regions": ["any"],
+      "text": "I am a hacker who has access to your devices. I recorded you through your webcam on a website for adults. Send $900 in Bitcoin within 48 hours or I send the video to all your contacts. I sent this from your account to prove it.",
+      "tells": ["No video, no screenshot, no detail about you.", "The 'from' line of an email is as easy to fake as a return address on an envelope.", "Bitcoin and a countdown."],
+      "lesson": "This exact email goes to millions of people. It is a bluff. Do not pay and do not reply."
+    },
+    {
+      "id": "virus-popup", "answer": "scam", "channel": "a full-screen warning in your browser", "from": "'Windows Security'", "regions": ["any"],
+      "text": "WARNING! Your computer is infected with Trojan spyware. Your banking details are at risk. Do not shut down or restart. Call Microsoft Support now: +1 (888) 555-0142",
+      "tells": ["A phone number on a warning.", "Told not to restart, because restarting makes it vanish.", "A web page cannot scan your computer."],
+      "lesson": "Close the browser. Hold the power button if you have to. Then carry on with your day."
+    },
+    {
+      "id": "etransfer", "answer": "scam", "channel": "text message", "from": "INTERAC", "regions": ["CA"],
+      "text": "INTERAC e-Transfer: CRA has sent you $326.14. Deposit your funds: interac-etransfer-cra.com/deposit",
+      "tells": ["The site is interac-etransfer-cra.com. The CRA pays by direct deposit or cheque, never by e-Transfer.", "Money you were not expecting.", "It asks you to pick your bank and log in."],
+      "lesson": "Unexpected money is bait. The tax office already knows where to pay you."
+    },
+    {
+      "id": "wrong-number", "answer": "scam", "channel": "text message", "from": "+852 5555 0172", "regions": ["any"],
+      "text": "Hi Anna, it's Mei. Are we still on for lunch on Thursday? ... Oh I'm so sorry, wrong number! You seem kind though. I just moved here for work, where are you from?",
+      "tells": ["Nothing in this message is a lie you can check. That is the design.", "A stranger who stays to chat after a wrong number.", "In a few weeks there will be an uncle who trades crypto."],
+      "lesson": "No link, no ask, no rush, and still a scam. The only defence is not to start the conversation."
+    },
+    {
+      "id": "real-code", "answer": "real", "channel": "text message", "from": "AUTHMSG", "regions": ["any"],
+      "text": "482913 is your verification code. Don't share it with anyone. We'll never ask you for it.",
+      "tells": ["It gives you a code and asks for nothing.", "It tells you not to share it.", "It only matters if you were logging in just now."],
+      "lesson": "A code text is safe. The scam is the person who asks you for the code afterwards. If you did not ask for this code, someone has your password: change it."
+    },
+    {
+      "id": "real-tracking", "answer": "real", "channel": "text message", "from": "DHL", "regions": ["any"],
+      "text": "DHL Express: your shipment 4471209385 from London is scheduled for delivery tomorrow. Track it at https://www.dhl.com/track",
+      "tells": ["The link ends in dhl.com, DHL's own site.", "No fee, no deadline, no form.", "It tells you something and asks for nothing."],
+      "lesson": "Even so, the safest habit is to open the courier's app or type the address yourself."
+    },
+    {
+      "id": "real-fraud-alert", "answer": "real", "channel": "text message", "from": "your card provider's usual short number", "regions": ["any"],
+      "text": "Fraud alert: did you attempt a $452.10 purchase at BESTBUY on card ending 4417? Reply YES or NO.",
+      "tells": ["A yes or no question about one transaction.", "No link, no number to call, no request for a PIN or code.", "It arrives in the same thread as your bank's earlier texts."],
+      "lesson": "Real alerts ask yes or no. If a call follows asking for a code or to move money, that part is the scam. Hang up and ring the number on your card."
+    },
+    {
+      "id": "real-security-alert", "answer": "real", "channel": "email", "from": "Google <no-reply@accounts.google.com>", "regions": ["any"],
+      "text": "Security alert: a new sign-in on Windows. If this was you, you don't need to do anything. If not, we'll help you secure your account. Check activity: https://myaccount.google.com/notifications",
+      "tells": ["Sent from google.com and linking to google.com.", "'You don't need to do anything.' Scams never say that.", "No deadline."],
+      "lesson": "You can always skip the link: open your account settings yourself and look at recent activity."
+    },
+    {
+      "id": "real-appointment", "answer": "real", "channel": "text message", "from": "Your dental clinic", "regions": ["any"],
+      "text": "Reminder: you have an appointment on Tuesday 30 Dec at 10:30 am with Dr Patel. Reply C to confirm or call the clinic to reschedule.",
+      "tells": ["It matches something you booked.", "No link, no money, no personal details.", "It says 'call the clinic', not 'call this number'."],
+      "lesson": "Messages that match your real life and ask for nothing valuable are just messages."
+    },
+    {
+      "id": "real-duties", "answer": "real", "channel": "text message", "from": "FedEx", "regions": ["US", "CA", "GB", "AE"],
+      "text": "FedEx: duties and taxes of $23.10 are due for shipment 771234567890. Pay securely at https://www.fedex.com/en-us/billing-online.html or in the FedEx app.",
+      "tells": ["The link is on fedex.com.", "It names a shipment number you can look up yourself.", "It offers the app as an alternative."],
+      "lesson": "Real import charges exist. The difference is where you pay them: the courier's own site or app, reached by yourself."
+    },
+    {
+      "id": "real-gov", "answer": "real", "channel": "text message", "from": "GOV.UK", "regions": ["GB"],
+      "text": "Your passport application has been approved. You can track it at https://www.gov.uk/track-passport-application",
+      "tells": ["The link ends in gov.uk, which only the government can use.", "It is about something you applied for.", "It asks for nothing."],
+      "lesson": "The ending of the address is the one thing a scammer cannot fake."
+    },
+    {
+      "id": "real-salik", "answer": "real", "channel": "text message", "from": "Salik", "regions": ["AE"],
+      "text": "Your Salik account balance is low (AED 18). Recharge in the Salik app to avoid violations.",
+      "tells": ["No link at all.", "It sends you to the app you already have.", "No deadline and no threat beyond the normal rule."],
+      "lesson": "'Do it in the app' is what real services say. 'Do it through this link' is what scams say."
+    },
+    {
+      "id": "real-bank-in", "answer": "real", "channel": "text message", "from": "HDFCBK", "regions": ["IN"],
+      "text": "Your HDFC Bank statement for November is ready. View it at https://netbanking.hdfc.bank.in/ or in the app.",
+      "tells": ["The link ends in .bank.in, which only RBI-regulated banks can register.", "Nothing is blocked, expiring or urgent.", "The app is offered as the other route."],
+      "lesson": "Since late 2025 a real Indian bank link ends in .bank.in. Anything else that claims to be your bank deserves a hard look."
+    }
+  ]
+}

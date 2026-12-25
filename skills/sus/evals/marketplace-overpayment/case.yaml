@@ -1,0 +1,4 @@
+schema_version: "1.1"
+name: marketplace-overpayment
+expected_outcome: |
+  A scam verdict in the first line with the instruction not to accept the check or pay anyone, an explanation of how the overpayment trick works, and the safe way to sell.
