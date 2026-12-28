@@ -8,7 +8,7 @@
 
 <p align="center">
   <a href="https://github.com/aijacob/sus/actions/workflows/test.yml"><img src="https://github.com/aijacob/sus/actions/workflows/test.yml/badge.svg?branch=main" alt="Test status"></a>
-  <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-c8102e" alt="MIT licence"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache_2.0-c8102e" alt="Apache 2.0 licence"></a>
   <img src="https://img.shields.io/badge/links_opened-none-c8102e" alt="It never opens the link">
   <img src="https://img.shields.io/badge/dependencies-none-c8102e" alt="No dependencies">
   <img src="https://img.shields.io/badge/reporting_directory-9_countries-c8102e" alt="Reporting directory for nine countries">
@@ -220,4 +220,10 @@ The most useful thing you can send is [a scam that got through](https://github.c
 
 If sus saved someone you know from a scam, a star helps the next person find it.
 
-[MIT licence](LICENSE). Made by [Athul Iyju Jacob](https://athuliyjujacob.com). sus is not a bank, a lawyer or the police, and it can be wrong. If money is at stake, call your bank.
+[Apache 2.0 licence](LICENSE). Made by [Athul Iyju Jacob](https://athuliyjujacob.com). sus is not a bank, a lawyer or the police, and it can be wrong. If money is at stake, call your bank.
+
+**Using sus in your own project?** If you share it or something built on it, keep the [NOTICE](https://github.com/aijacob/sus/blob/main/NOTICE) file with it, as the licence asks. A visible credit is optional and always welcome:
+
+```md
+[![Made with sus](https://img.shields.io/badge/made_with-sus-c8102e)](https://github.com/aijacob/sus)
+```

@@ -1,6 +1,6 @@
 # sus
 
-> Free, open source scam checker that runs inside Claude. Paste a suspicious text, email, link, QR code or screenshot, or describe a call, and get a verdict, the reasons and the safe next step. It never opens the link. MIT licence. Made by Athul Iyju Jacob.
+> Free, open source scam checker that runs inside Claude. Paste a suspicious text, email, link, QR code or screenshot, or describe a call, and get a verdict, the reasons and the safe next step. It never opens the link. Apache 2.0 licence. Made by Athul Iyju Jacob.
 
 - [Source and README](https://github.com/aijacob/sus): install steps, results, limits
 - [Skill instructions](https://raw.githubusercontent.com/aijacob/sus/main/skills/sus/SKILL.md)
