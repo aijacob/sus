@@ -17,7 +17,7 @@ Zero dependencies. Works offline. Python 3.8+.
 The reading is a floor, never the final verdict. A person or a model still
 has to judge the story. See SKILL.md.
 
-MIT License. https://github.com/aijacob/sus
+Apache License 2.0. https://github.com/aijacob/sus
 """
 from __future__ import annotations
 

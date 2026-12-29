@@ -6,7 +6,7 @@ viewer already has, so nothing is embedded and the file opens anywhere. For
 languages whose letters those fonts lack (Arabic, Hindi, Chinese and so on)
 it fills an HTML page instead, which any browser can print.
 
-Used by `sus.py sheet`. MIT License. https://github.com/aijacob/sus
+Used by `sus.py sheet`. Apache License 2.0. https://github.com/aijacob/sus
 """
 from __future__ import annotations
 
